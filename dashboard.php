@@ -13,6 +13,7 @@ $stmt = $pdo->prepare("SELECT * FROM users WHERE id = ?");
 $stmt->execute([$user_id]);
 $user = $stmt->fetch(PDO::FETCH_ASSOC);
 
+
 // Statistik user
 $stmt = $pdo->prepare("SELECT COUNT(*) FROM posts WHERE user_id = ?");
 $stmt->execute([$user_id]);
@@ -67,11 +68,12 @@ $stmt->execute();
 $recent_feed_threads = $stmt->fetchAll(PDO::FETCH_ASSOC);
 
 include 'includes/header.php';
+
 ?>
 
 <div class="container">
     <div class="card mb-2">
-        <h1>Dashboard LearnConnect</h1>
+        <h1>Dashboard</h1>
         <p>Selamat datang kembali, <strong><?php echo htmlspecialchars($user['nama']); ?></strong>!</p>
     </div>
 

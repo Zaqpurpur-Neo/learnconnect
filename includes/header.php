@@ -27,7 +27,7 @@ $request_uri = $_SERVER['REQUEST_URI'];
         <div class="nav-container">
             <div class="nav-logo">
                 <a href="<?php echo $base_path; ?>index.php">LearnConnect</a>
-            </div>
+			</div>
             <div class="nav-menu">
 				<a href="<?php echo $base_path; ?>index.php" class="nav-link <?= str_contains($request_uri, "index.php") == 1 ? "selected" : "" ?>">Beranda</a>
                 <a href="<?php echo $base_path; ?>forum.php" class="nav-link <?= str_contains($request_uri, "forum.php") == 1 ? "selected" : "" ?>">Forum</a>
@@ -38,6 +38,19 @@ $request_uri = $_SERVER['REQUEST_URI'];
                         <div class="dropdown-menu">
                             <a href="<?php echo $base_path; ?>posts/create.php" class="dropdown-link">Buat Postingan</a>
                             <a href="<?php echo $base_path; ?>threads/create.php" class="dropdown-link">Buat Thread</a>
+                        </div>
+					</div>
+
+                    <div class="nav-dropdown">
+                        <a href="#" class="nav-link">Kategori <span class="dropdown-arrow">▼</span></a>
+                        <div class="dropdown-menu">
+						<a class="dropdown-link" href="<?php echo $base_path ?? ''; ?>category.php?name=Algoritma">Algoritma</a>
+						<a class="dropdown-link" href="<?php echo $base_path ?? ''; ?>category.php?name=Web">Web Development</a>
+						<a class="dropdown-link" href="<?php echo $base_path ?? ''; ?>category.php?name=Jaringan">Jaringan</a>
+						<a class="dropdown-link" href="<?php echo $base_path ?? ''; ?>category.php?name=Basis Data">Basis Data</a>
+						<a class="dropdown-link" href="<?php echo $base_path ?? ''; ?>category.php?name=AI">Artificial Intelligence</a>
+                        <a class="dropdown-link" href="<?php echo $base_path ?? ''; ?>category.php?name=Lainnya">Lainnya Data</a>
+
                         </div>
                     </div>
                     <a href="<?php echo $base_path; ?>profile.php" class="nav-link <?= str_contains($request_uri, "profile.php") == 1 ? "selected" : "" ?> ">Profil</a>
