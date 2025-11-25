@@ -243,7 +243,7 @@ include 'includes/header.php';
         <?php if (empty($top_categories)): ?>
             <p>Belum ada data kategori.</p>
         <?php else: ?>
-            <div class="grid grid-3">
+            <div class="stats-grid grid-3">
                 <?php foreach ($top_categories as $category): ?>
                     <div class="stat-card">
                         <span class="stat-number"><?php echo $category['jumlah']; ?></span>

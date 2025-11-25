@@ -54,7 +54,9 @@ include '../includes/header.php';
     <div class="card mb-2">
         <div class="post-header">
             <div class="post-author">
-                <div>
+                	<div class="author-avatar">
+                        <?php echo strtoupper(substr($post['nama'], 0, 1)); ?>
+                    </div><div>
                     <strong><?php echo htmlspecialchars($post['nama']); ?></strong>
                     <div class="post-meta">
                         <?php echo format_date($post['created_at']); ?> • 

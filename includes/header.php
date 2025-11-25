@@ -19,7 +19,8 @@ $request_uri = $_SERVER['REQUEST_URI'];
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title><?php echo $page_title; ?> - LearnConnect</title>
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+	<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+	<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
     <link rel="stylesheet" href="<?php echo $base_path; ?>assets/css/style.css">
 </head>
 <body>
@@ -36,8 +37,8 @@ $request_uri = $_SERVER['REQUEST_URI'];
                     <div class="nav-dropdown">
                         <a href="#" class="nav-link">Buat <span class="dropdown-arrow">▼</span></a>
                         <div class="dropdown-menu">
-                            <a href="<?php echo $base_path; ?>posts/create.php" class="dropdown-link">Buat Postingan</a>
-                            <a href="<?php echo $base_path; ?>threads/create.php" class="dropdown-link">Buat Thread</a>
+                            <a href="<?php echo $base_path; ?>posts/create.php" class="dropdown-link"><i class="fa-solid fa-image"></i> Buat Postingan</a>
+                            <a href="<?php echo $base_path; ?>threads/create.php" class="dropdown-link"><i class="fa-solid fa-message"></i>Buat Thread</a>
                         </div>
 					</div>
 

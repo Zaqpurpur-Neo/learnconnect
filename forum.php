@@ -35,7 +35,10 @@ include 'includes/header.php';
         <?php foreach ($threads as $thread): ?>
             <div class="card thread-card">
                 <div class="post-header">
-                    <div class="post-author">
+					<div class="post-author">
+						<div class="author-avatar">
+                            <?php echo strtoupper(substr($thread['nama'], 0, 1)); ?>
+                        </div>
                         <div>
                             <strong><?php echo htmlspecialchars($thread['nama']); ?></strong>
                             <div class="post-meta">

@@ -53,7 +53,10 @@ include '../includes/header.php';
 <div class="container">
     <div class="card mb-2">
         <div class="post-header">
-            <div class="post-author">
+			<div class="post-author">
+				<div class="author-avatar">
+					<?php echo strtoupper(substr($thread['nama'], 0, 1)); ?>
+				</div>
                 <div>
                     <strong><?php echo htmlspecialchars($thread['nama']); ?></strong>
                     <div class="post-meta">
