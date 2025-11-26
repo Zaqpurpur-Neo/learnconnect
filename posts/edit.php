@@ -84,7 +84,10 @@ if ($_SERVER['REQUEST_METHOD'] == 'POST') {
             $post['judul'] = $judul;
             $post['isi'] = $isi;
             $post['kategori'] = $kategori;
-            $post['gambar'] = $gambar;
+			$post['gambar'] = $gambar;
+
+			header("Location: detail.php?id=" . $post_id);
+			exit;
         } else {
             $error = "Terjadi kesalahan saat memperbarui postingan!";
         }

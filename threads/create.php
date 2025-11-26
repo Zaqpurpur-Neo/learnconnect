@@ -23,7 +23,9 @@ if ($_SERVER['REQUEST_METHOD'] == 'POST') {
 			$success = "Thread diskusi berhasil dibuat!";
 
             // Reset form
-            $judul = $deskripsi = $kategori = '';
+			$judul = $deskripsi = $kategori = '';
+			header("Location: ../forum.php");
+			exit;
         } else {
             $error = "Terjadi kesalahan saat membuat thread!";
         }

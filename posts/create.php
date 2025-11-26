@@ -46,7 +46,10 @@ if ($_SERVER['REQUEST_METHOD'] == 'POST') {
         if ($stmt->execute([$_SESSION['user_id'], $judul, $isi, $kategori, $gambar])) {
             $success = "Postingan berhasil dibuat!";
             // Reset form
-            $judul = $isi = $kategori = '';
+			$judul = $isi = $kategori = '';
+
+			header("Location: ../index.php");
+			exit;
         } else {
             $error = "Terjadi kesalahan saat membuat postingan!";
         }

@@ -44,7 +44,10 @@ if ($_SERVER['REQUEST_METHOD'] == 'POST') {
             // Update data thread
             $thread['judul'] = $judul;
             $thread['deskripsi'] = $deskripsi;
-            $thread['kategori'] = $kategori;
+			$thread['kategori'] = $kategori;
+
+			header("Location: detail.php?id=" . $thread_id);
+			exit;
         } else {
             $error = "Terjadi kesalahan saat memperbarui thread!";
         }
